@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Portal</title>  
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Company HR Portal</h1>
+        <nav>
+            <ul style="list-style: none;">
+                <li> <a href="#Employee-registration">Employee Registration</a></li>
+                <li> <a href="#Emmployee-Diectory">Employee Directory</a></li>
+                <li> <a href="#Contact-Us">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <img src="images/images.png"width="100%">
+
+    <section id="#Employee-registration">
+        <h2>Employee registration</h2>
+        <p>Fill this form to register as a <en>employee</en></p>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name"><br>
+            <label for="email">Email id:</label>
+            <input type="email" name="" id="Email"><br>
+            <label for="password">password:</label>
+            <input type="password" name="" id="password"><br>
+            <label for="Age">Age:</label>
+            <input type="number" name="" id="age"><br>
+            <label for="role">Role:</label>
+            <select>
+                <option value="Software Engineer">Software engineer</option>
+                <option value="Product Manager">Product Manager</option>
+                <option value="Designer">Designer</option>
+                <option value="HR Designer">HR Designer</option>
+            </select><br><br>
+            <label for="joining date">Joining date</label>
+            <input type="date" name="" id="joining date"><br>
+            <button type="submit">submit</button>
+        </form>
+    </section>
+
+    <section id="#Emmployee-Diectory">
+        <h2>Employee Directory</h2>
+        <p>Lists of all registers employees.</p>
+        <table>
+            <tr>
+                <th>Employee Id</th>
+                <th>Employee Name</th>
+                <th>Employee Role</th>
+            </tr>
+            <tr>
+                <td>234</td>
+                <td>Shruti Raj</td>
+                <td>Software Engineer</td>
+            </tr>
+            <tr>
+                <td>964</td>
+                <td>Sanju Dixit</td>
+                <td>Product Manager</td>
+            </tr>
+            <tr>
+                <td>525</td>
+                <td>Ajeet Singh</td>
+                <td>HR Designer</td>
+            </tr>
+        </table>
+    </section>
+    <section id="Contact-Us">
+     <h2>Contact Us</h2>
+     <p>you can contact us at company@office.com or visit us between 9Am to 5PM </p>
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.804168617115!2d77.70148057507666!3d12.984373787332162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae176568fa49e7%3A0xc14ffe9b3aa1a72f!2sMicrosoft%20Luxor%20North%20Tower!5e0!3m2!1sen!2sin!4v1749915516652!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </section>
+    <footer>
+        <p>&copy;2023 Microsoft Company</p>
+    </footer>
+</body>
+</html>
